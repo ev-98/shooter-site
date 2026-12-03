@@ -139,6 +139,25 @@
 
   .dots button.active { background: #111; border-color: #111; }
 
+  .steam {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    text-align: center;
+  }
+
+  .steam img {
+    display: block;
+    width: clamp(160px, 50vw, 240px);
+    height: auto;
+  }
+
+  .steam b {
+    font-size: 13px;
+    letter-spacing: 0.04em;
+  }
+
   .downloads {
     display: flex;
     flex-wrap: wrap;
@@ -194,12 +213,17 @@
   </div>
   <div class="dots" id="dots"></div>
 
+  <div class="steam">
+    <a href="https://store.steampowered.com/app/5606100/shooter/?beta=1"><img src="assets/steam_logo.svg" alt="Steam"></a>
+    <b>AVAILABLE ON STEAM!</b>
+  </div>
+
   <div class="downloads">
     <a href="https://github.com/ev-98/shooter/releases/latest/download/shooter-windows.zip">Windows</a>
     <a href="https://github.com/ev-98/shooter/releases/latest/download/shooter-macos.zip">Mac</a>
     <a href="https://github.com/ev-98/shooter/releases/latest/download/shooter-linux.zip">Linux</a>
   </div>
-  <p class="version">Latest build: v1.0.2</p>
+  <p class="version">Latest build: v1.0.3</p>
 
   <footer>
     <a href="https://ev4.life/">ev4.life</a>
