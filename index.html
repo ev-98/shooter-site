@@ -223,13 +223,18 @@
     <a href="https://github.com/ev-98/shooter/releases/latest/download/shooter-macos.zip">Mac</a>
     <a href="https://github.com/ev-98/shooter/releases/latest/download/shooter-linux.zip">Linux</a>
   </div>
-  <p class="version">Latest build: v1.0.3</p>
+  <p class="version">Latest build: <span id="version">v1.0.3</span></p>
 
   <footer>
     <a href="https://ev4.life/">ev4.life</a>
   </footer>
 
 <script>
+  fetch('https://api.github.com/repos/ev-98/shooter/releases/latest')
+    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(r => { if (r.tag_name) document.getElementById('version').textContent = r.tag_name; })
+    .catch(() => {});
+
   const track = document.getElementById('track');
   const slides = track.querySelectorAll('img');
   const dotsWrap = document.getElementById('dots');
